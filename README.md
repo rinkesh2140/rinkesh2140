@@ -10,8 +10,8 @@ with the problem it solves, how to install it and an example.
 
 | Repository | What it does |
 |---|---|
-| [linelist-check](https://github.com/rinkesh2140/linelist-check) | Checks piping line list CSV files for duplicates, line-number format, ranges and allowed values, so line list errors are caught before they reach the model. |
-| [renamemaster](https://github.com/rinkesh2140/renamemaster) | Windows desktop app for renaming hundreds of drawing PDFs at once with rules, Excel-style editing and formulas, with preview, conflict checks and undo. |
+| [linelist-check](https://github.com/rinkesh2140/linelist-check) | Line list errors are often caught only after the list reaches the model. Checks piping line list CSV files for duplicates, line-number format, ranges and allowed values. |
+| [renamemaster](https://github.com/rinkesh2140/renamemaster) | Renaming a batch of drawing PDFs by hand takes hours and typos slip through. Windows app that renames hundreds of files at once with stackable rules, live preview, conflict checks and undo. |
 
 ## What I work with
 
